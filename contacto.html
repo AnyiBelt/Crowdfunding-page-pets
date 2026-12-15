@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacto</title>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navegacion">
+            <a href="index.html">
+                <img src="" alt="ir a la pagina de inicio">
+            </a>
+            <div>
+                <a href="index.html">Inicio</a>
+                <a href="historias.html">Historias</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <a href="donar.html" class="button-primary">Donar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contacto">
+            <div class="left-content">
+                <div class="top">
+                    <span>CONTACTO</span>
+                    <h1>Hablemos</h1>
+                    <p class="lead"> ¿Tienes una pregunta, quieres colaborar o quieres contar la historia de un perro? Escríbenos.</p>
+                </div>
+                <div class="bottom">
+                    <span>CORREO DIRECTO</span>
+                    <p>hola@segundahuella.org</p>
+                    <p class="small">Atendemos mensajes de lunes a viernes.</p>
+                </div>
+            </div>
+            <div class="right-content">
+                <h2>Envíanos un mensaje</h2>
+                <p class="small">campos obligatorios*</p>
+
+                <form>
+                    <div class="top-content">
+                        <label for="fname">Nombre*</label>
+                        <input type="text" id="fname" name="fname" placeholder="Tu nombre" required>
+                        <label for="fcorreo">Correo electronico*</label>
+                        <input type="email" id="fcorreo" name="fcorreo" placeholder="nombre@ejemplo.com" required>
+                    </div>
+                    <div class="dropdown">
+                        <label for="cars">Motivo*</label>
+                        <button type="button">Selecciona un motivo</button>
+                        <ul class="dropdown-menu">
+                            <li><label><input type="checkbox" name="motivo" value="historia">Quiero contar mi historia</label></li>
+                            <li><label><input type="checkbox" name="motivo" value="donacion">Tengo una duda sobre mi donación</label></li>
+                            <li><label><input type="checkbox" name="motivo" value="adoptar">Quiero adoptar o ser hogar temporal</label></li>
+                            <li><label><input type="checkbox" name="interes" value="voluntario">Quiero ser voluntario/a</label></li>
+                            <li><label><input type="checkbox" name="interes" value="colaborar">Quiero colaborar como empresa</label></li>
+                            <li><label><input type="checkbox" name="interes" value="donacion">Otro motivo</label></li>
+                        </ul>
+                    </div>
+
+                    <label for="mensaje">Mensaje*</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" cols="50">Cuéntanos cómo podemos ayudarte.</textarea>
+
+                    <input type="checkbox" id="politica" name="politica" value="politica">
+                    <label for="politica">Acepto la política de privacidad.</label><br>
+                    <a href="#" class="button-primary">Enviar mensaje</a>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top"> 
+            <div class="footer-brand"> 
+                <div class="logo"> 
+                    <span class="logo-icon">SH</span> 
+                    <strong>Segunda Huella</strong> 
+                </div> 
+                <p>Una segunda oportunidad para los perros que más lo necesitan.</p> 
+            </div> 
+            <div class="footer-links"> 
+                <div class="link-group"> 
+                    <h4>EXPLORA</h4> 
+                    <ul>
+                        <li><a href="inicio.html">Inicio</a></li> 
+                        <li><a href="historias.html">Historias</a></li> 
+                        <li><a href="contacto.html">Contacto</a></li> 
+                    </ul> 
+                </div> 
+                <div class="link-group"> 
+                    <h4>ESTAMOS EN CONTACTO</h4> 
+                    <p><a href="mailto:hola@segundahuella.org">hola@segundahuella.org</a></p> 
+                    <a href="#donar">Haz una donación</a> 
+                </div> 
+            </div> 
+        </div> 
+        <div class="footer-bottom"> 
+            <p>© Segunda Huella · Fundación de rescate canino</p> 
+            <div class="legal-links"> 
+                <a href="#">Privacidad</a> / <a href="#">Términos</a> 
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

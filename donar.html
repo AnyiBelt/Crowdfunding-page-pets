@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donar</title>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navegacion">
+            <a href="index.html">
+                <img src="" alt="ir a la pagina de inicio">
+            </a>
+            <div>
+                <a href="index.html">Inicio</a>
+                <a href="historias.html">Historias</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <a href="donar.html" class="button-primary">Donar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="donar-header">
+            <span>APOYA EL RESCATE CANINO</span>
+            <h1>Haz una donación</h1>
+            <p class="lead">Tu aporte ayuda a cubrir alimento, tratamientos veterinarios y refugio.</p>
+        </section>
+        <section class="donacion">
+            <div class="importe">
+                <div class="seleccion">
+                    <h4> 01 / SELECCIÓN</h4>
+                    <h3>Elige cuánto donar</h3>
+                    <div class="two-buttons">
+                        <a class="button-primary">Una vez</a>
+                        <a class="button-secondary">Mensual</a>
+                    </div>
+                    <div class="four-buttons">
+                        <a class="button-secondary">US$ 10</a>
+                        <a class="button-primary">US$ 25</a>
+                        <a class="button-secondary">US$ 50</a>
+                        <a class="button-secondary">US$ 100</a>
+                    </div>
+                    <label for="montodonacion">Monto de la donación (USD) *</label><br>
+                    <input type="number" id="montodonacion" name="montodonacion" placeholder="US$ 25,00" required>
+                </div>
+
+                <div class="contacto">
+                    <h4>02 / CONTACTO</h4>
+                    <h3>Tus Datos</h3>
+                    <form>
+                        <label for="fname">Nombre completo *</label>
+                        <input type="text" id="fname" name="fname">
+                        <label for="fname">Correo electrónico *</label>
+                        <input type="text" id="fname" name="fname">
+                    </form>
+                    <p>Usaremos tu correo para enviarte el comprobante.</p>
+                </div>
+
+                <div class="pago">
+                    <h4>03 / PAGO</h4>
+                    <h3>Paga con tarjeta</h3>
+                    <form>
+                        <label for="tarjetaname">Nombre en la tarjeta *</label>
+                        <input type="text" id="tarjetaname" name="tarjetaname" value="Tal como figura en la tarjeta"><br>
+                        <label for="tarjetanum">Número de tarjeta *</label>
+                        <input type="number" id="tarjetanum" name="tarjetanum" value="0000 0000 0000 0000"><br>
+                        <label for="vencimiento">Vencimiento *</label>
+                        <input type="date" id="vencimiento" name="vencimiento" value="MM / AA">
+                        <label for="cod">Código de seguridad *</label>
+                        <input type="password" id="cod" name="cod" value="CVV"><br>
+                        <label for="pais">País o región *</label>
+                        <input type="text" id="pais" name="pais" value="Selecciona tu país">
+                        <label for="codpostal">Código postal</label>
+                        <input type="number" id="codpostal" name="codpostal" value="Código postal">
+                    </form>
+                </div>
+
+                <input type="checkbox" id="anonima" name="anonima" value="Bike">
+                <label for="anonima">Quiero que mi donación sea anónima.</label><br>
+                <p>Al donar, aceptas los términos y la política de privacidad.</p>
+                <a class="button-secondary">Confirmar donación de US$ 25</a>
+
+            </div>
+            <div class="resumen">
+                <h4>RESUMEN</h4>
+                <h3>Tu donación</h3>
+                <div>
+                    <p>Donación única</p>
+                    <p>US$ 25,00</p>
+                </div>
+                <div>
+                    <p>Total</p>
+                    <h3>US$ 25,00</h3>
+                </div>
+            </div>
+            <div class="ayuda">
+                <h3>¿A dónde va tu aporte?</h3>
+                <p>A consultas veterinarias, tratamientos, alimento y estancias en hogares temporales.</p>
+                <div>
+                    <h4>¿Necesitas ayuda?</h4>
+                    <p>hola@segundahuella.org</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top"> 
+            <div class="footer-brand"> 
+                <div class="logo"> 
+                    <span class="logo-icon">SH</span> 
+                    <strong>Segunda Huella</strong> 
+                </div> 
+                <p>Una segunda oportunidad para los perros que más lo necesitan.</p> 
+            </div> 
+            <div class="footer-links"> 
+                <div class="link-group"> 
+                    <h4>EXPLORA</h4> 
+                    <ul>
+                        <li><a href="inicio.html">Inicio</a></li> 
+                        <li><a href="historias.html">Historias</a></li> 
+                        <li><a href="contacto.html">Contacto</a></li> 
+                    </ul> 
+                </div> 
+                <div class="link-group"> 
+                    <h4>ESTAMOS EN CONTACTO</h4> 
+                    <p><a href="mailto:hola@segundahuella.org">hola@segundahuella.org</a></p> 
+                    <a href="donar.html">Haz una donación</a> 
+                </div> 
+            </div> 
+        </div> 
+        <div class="footer-bottom"> 
+            <p>© Segunda Huella · Fundación de rescate canino</p> 
+            <div class="legal-links"> 
+                <a href="#">Privacidad</a> / <a href="#">Términos</a> 
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
