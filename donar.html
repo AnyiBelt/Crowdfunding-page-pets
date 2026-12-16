@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Donar</title>
+    <title>Realizar una donación - Segunda Huella</title>
+    <meta name="description" content="Formulario oficial de donaciones para la fundacion segunda huella">
 </head>
 <body>
     <header class="site-header">
@@ -26,83 +27,123 @@
             <h1>Haz una donación</h1>
             <p class="lead">Tu aporte ayuda a cubrir alimento, tratamientos veterinarios y refugio.</p>
         </section>
-        <section class="donacion">
-            <div class="importe">
-                <div class="seleccion">
-                    <h4> 01 / SELECCIÓN</h4>
-                    <h3>Elige cuánto donar</h3>
-                    <div class="two-buttons">
-                        <a class="button-primary">Una vez</a>
-                        <a class="button-secondary">Mensual</a>
+        <section class="form-container">
+            <form action="#" method="post" class="form-donacion">
+
+                <fieldset>
+                    <legend> 01 / IMPORTE — Elige cuánto donar </legend>
+                
+                    <div class="frecuencia-groupe">
+                        <input type="radio" id="frecuencia_una_vez" name="frecuencia" value="mensual">
+                        <label for="frecuencia_una_vez">Una vez</label>
+
+                        <input type="radio" id="frecuencia_mensual" name="frecuencia" value="mensual">
+                        <label for="frecuencia_mensual">Mensual</label>
                     </div>
-                    <div class="four-buttons">
-                        <a class="button-secondary">US$ 10</a>
-                        <a class="button-primary">US$ 25</a>
-                        <a class="button-secondary">US$ 50</a>
-                        <a class="button-secondary">US$ 100</a>
+
+                    <div class="present-amounts">
+                        <input type="radio" id="monto_10" name="monto_present" value="10">
+                        <label for="monto_10">US$ 10</label>
+
+                        <input type="radio" id="monto_25" name="monto_present" value="25" checked>
+                        <label for="monto_25">US$ 25</label>
+
+                        <input type="radio" id="monto_50" name="monto_present" value="50">
+                        <label for="monto_50">US$ 50</label>
+
+                        <input type="radio" id="monto_100" name="monto_present" value="100">
+                        <label for="monto_100">US$ 100</label>
                     </div>
-                    <label for="montodonacion">Monto de la donación (USD) *</label><br>
-                    <input type="number" id="montodonacion" name="montodonacion" placeholder="US$ 25,00" required>
-                </div>
 
-                <div class="contacto">
-                    <h4>02 / CONTACTO</h4>
-                    <h3>Tus Datos</h3>
-                    <form>
-                        <label for="fname">Nombre completo *</label>
-                        <input type="text" id="fname" name="fname">
-                        <label for="fname">Correo electrónico *</label>
-                        <input type="text" id="fname" name="fname">
-                    </form>
-                    <p>Usaremos tu correo para enviarte el comprobante.</p>
-                </div>
+                    <p>
+                        <label for="monto">Monto de la donación (USD)*</label>
+                        <input type="number" id="monto" value="25.00" min="1" step="0.01" required>
+                    </p>
+                </fieldset>
 
-                <div class="pago">
-                    <h4>03 / PAGO</h4>
-                    <h3>Paga con tarjeta</h3>
-                    <form>
-                        <label for="tarjetaname">Nombre en la tarjeta *</label>
-                        <input type="text" id="tarjetaname" name="tarjetaname" value="Tal como figura en la tarjeta"><br>
-                        <label for="tarjetanum">Número de tarjeta *</label>
-                        <input type="number" id="tarjetanum" name="tarjetanum" value="0000 0000 0000 0000"><br>
-                        <label for="vencimiento">Vencimiento *</label>
-                        <input type="date" id="vencimiento" name="vencimiento" value="MM / AA">
-                        <label for="cod">Código de seguridad *</label>
-                        <input type="password" id="cod" name="cod" value="CVV"><br>
-                        <label for="pais">País o región *</label>
-                        <input type="text" id="pais" name="pais" value="Selecciona tu país">
-                        <label for="codpostal">Código postal</label>
-                        <input type="number" id="codpostal" name="codpostal" value="Código postal">
-                    </form>
-                </div>
+                <fieldset>
+                    <legend> 02 / CONTACTO — Tus datos </legend>
 
-                <input type="checkbox" id="anonima" name="anonima" value="Bike">
-                <label for="anonima">Quiero que mi donación sea anónima.</label><br>
-                <p>Al donar, aceptas los términos y la política de privacidad.</p>
-                <a class="button-secondary">Confirmar donación de US$ 25</a>
+                    <p>
+                        <label for="nombre"> Nombre completo*</label><br>
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre y apellido" required>
+                    </p>
 
-            </div>
+                    <p>
+                        <label for="email"> Correo electronico*</label><br>
+                        <input type="email" id="email" name="email" placeholder="nombre@ejemplo.com" required>
+                        <small>Usaremos tu correo para enviarte el comprobante.</small>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend> 03 / PAGO — Paga con tarjeta </legend>
+
+                    <p>
+                        <label for="nombre_tarjeta">Nombre de la tarjeta*</label><br>
+                        <input type="text" id="nombre_tarjeta" name="nombre_tarjeta" placeholder="Tal como figura en la tarjeta" required>
+                    </p>
+
+                    <p>
+                        <label for="numero_tarjeta">Numero de tarjeta*</label><br>
+                        <input type="text" id="numero_tarjeta" name="numero_tarjeta" placeholder="0000 0000 0000 0000" required>
+                    </p>
+
+                    <div class="row-two-columns">
+                        <p>
+                            <label for="vencimiento">Vencimiento*</label><br>
+                            <input type="text" id="vencimiento" name="vencimiento" placeholder="MM / AA" required>
+                        </p>
+                        <p>
+                            <label for="cvv">Codigo de seguridad*</label><br>
+                            <input type="number" id="cvv" name="cvv" placeholder="CVV" min="100" max="9999" required>
+                        </p>
+                    </div>
+
+                    <div class="row-two-columns">
+                        <p>
+                            <label for="pais">País o región</label><br>
+                            <select name="pais" id="pais">
+                                <option value="" disabled selected> Selecciona tu país</option>
+                                <option value="AR">Argentina</option>
+                                <option value="CL">Chile</option>
+                                <option value="CO">Colombia</option>
+                                <option value="ES">España</option>
+                                <option value="MX">México</option>
+                                <option value="OTRO">Otro país</option>
+                            </select>
+                        </p>
+                        <p>
+                            <label for="codigo_postal">Código postal</label><br>
+                            <input type="text" id="codigo_postal" name="codigo_postal" placeholder="codigo_postal">
+                        </p>
+                    </div>
+                    <p>
+                        <input for="checkbox" id="anonima" name="anonima" value="si"></input>
+                        <label for="anonima">Quiero que mi donación sea anónima.</label>
+                    </p>
+                    <p class="legal-disclamer">Al donar, aceptas los términos y la política de privacidad.</p>
+
+                    <button type="submit" class="button primary">Confirmar donación de US$ 25</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <aside class="sidebar-info">
             <div class="resumen">
                 <h4>RESUMEN</h4>
                 <h3>Tu donación</h3>
-                <div>
-                    <p>Donación única</p>
-                    <p>US$ 25,00</p>
-                </div>
-                <div>
-                    <p>Total</p>
-                    <h3>US$ 25,00</h3>
-                </div>
+                <p>Donación única: <strong>US$ 25,00</strong></p>
+                <hr>
+                <p>Total: <strong>US$ 25,00</strong></p>
             </div>
             <div class="ayuda">
                 <h3>¿A dónde va tu aporte?</h3>
                 <p>A consultas veterinarias, tratamientos, alimento y estancias en hogares temporales.</p>
-                <div>
-                    <h4>¿Necesitas ayuda?</h4>
-                    <p>hola@segundahuella.org</p>
-                </div>
-            </div>
-        </section>
+                <h4>¿Necesitas ayuda?</h4>
+                <p><a href="mailto:hola@segundahuella.org">hola@segundahuella.org</a></p>
+            </div>      
+        </aside>
     </main>
 
     <footer class="site-footer">
